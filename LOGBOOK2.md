@@ -24,7 +24,8 @@
 
 ## Ataques
 
-- item1
-- item2
-- item3
-- item4
+Sete grupos conhecidos aproveitaram-se desta exploit, atacando empresas como Ray Ban, National Geographic, Cisco, Whirlpool, e Segway, entre outras.
+- **Group Bobry**, que usou a codificação de espaços em branco para ocultar o código que executa um skimmer de pagamento alojado num servidor remoto
+- **Group Belki**, que usou o CosmicSting com o CNEXT para plantar backdoors e malware skimmer
+- **Group Ondatry**, que utilizou malware de loader JavaScript personalizado para injetar forms de pagamento falsos que imitam os legítimos utilizados pelos sites comerciais
+- **Group Surki**, que utiliza a codificação XOR para ocultar código JavaScript
