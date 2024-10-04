@@ -3,10 +3,11 @@
 
 ## Identificação
 
-- **Descrição:** Falha XXE crítica em Adobe Commerce/Magento, permite execução remota de código e extração de dados sensíveis via XML malicioso. **Exemplos de Aplicações/Sistemas Operativos Relevantes:**
-- 1. **Adobe Commerce 2.4.6 e anteriores** — vulnerável a ataques de XXE.
-- 2. **Magento Open Source 2.4.6 e anteriores** — suscetível a exploração XXE.
-- 3. **Servidores Web Linux/Windows** — plataformas comuns para hospedagem.
+- **Descrição:** Falha XXE crítica em Adobe Commerce/Magento, permite execução remota de código e extração de dados sensíveis via XML malicioso. 
+**Exemplos de Aplicações/Sistemas Operativos Relevantes:**
+    - 1. **Adobe Commerce 2.4.6 e anteriores** — vulnerável a ataques de XXE.
+    - 2. **Magento Open Source 2.4.6 e anteriores** — suscetível a exploração XXE.
+    - 3. **Servidores Web Linux/Windows** — plataformas comuns para hospedagem.
 
 ## Catalogação
 
