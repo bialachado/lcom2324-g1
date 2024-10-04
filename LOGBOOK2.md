@@ -1,6 +1,8 @@
 
 # Trabalho realizado nas Semanas #2 e #3
 
+# CVE-2024-34102 | CosmicSting
+
 ## Identificação
 
 - **Descrição:** Falha XXE crítica em Adobe Commerce/Magento, permite execução remota de código e extração de dados sensíveis via XML malicioso. 
