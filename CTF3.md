@@ -11,7 +11,7 @@ Foi encontrada, na pagina de loja wordpress, um pacote wordpress à venda com as
 - *Booster for WooCommerce plugin 5.4.4*
 Utilizamos um motor de pesquisa para encontrar vulnerabilidades presentes nestes elementos, e foi encontrada uma no *MStore API 3.9.0*.
 
-##CVE-2023-2732
+## CVE-2023-2732
 
 Com o CVE identificado corretamente, falta realizar a exploit e obter a chave do segundo exercicio.
 Encontramos uma pagina github (*https://github.com/RandomRobbieBF/CVE-2023-2732*) que detalhou como utilizar esta exploit.
