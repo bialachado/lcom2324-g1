@@ -1,6 +1,6 @@
 # Trabalho realizado na semana #4
 
-# SEED Labs – Environment Variable and Set-UID Program Lab | CosmicSting
+# SEED Labs – Environment Variable and Set-UID Program Lab 
 
 ## Introdução
 
