@@ -524,9 +524,9 @@ sudo chmod 4755 catall
 
 
 ####  Observações
-** - Comportamento com system():** Ao usar o `system()`, qualquer utilizador pode tentar injetar comandos maliciosos que o shell irá interpretar e executar com privilégios elevados. Isso torna o `system()` inadequado para programas Set-UID, especialmente em situações onde o controlo de segurança é crítico.
+- **Comportamento com system():** Ao usar o `system()`, qualquer utilizador pode tentar injetar comandos maliciosos que o shell irá interpretar e executar com privilégios elevados. Isso torna o `system()` inadequado para programas Set-UID, especialmente em situações onde o controlo de segurança é crítico.
 
-** - Comportamento com `execve()`:** A função `execve()` elimina a vulnerabilidade associada ao `system()`, uma vez que o shell não é invocado e o controlo das variáveis de ambiente, como `PATH`, não influencia a execução do comando. Dessa forma, o programa mantém a segurança esperada e o utilizador malicioso não consegue explorar a execução de comandos.
+- **Comportamento com `execve()`:** A função `execve()` elimina a vulnerabilidade associada ao `system()`, uma vez que o shell não é invocado e o controlo das variáveis de ambiente, como `PATH`, não influencia a execução do comando. Dessa forma, o programa mantém a segurança esperada e o utilizador malicioso não consegue explorar a execução de comandos.
 
 *Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_8*
 
