@@ -55,7 +55,7 @@ Nota: A variável MY_VAR deixará de estar disponível após este comando.
 ![print4](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/Screenshot_2024-10-18_at_10.55.28.png)
 ![print5](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print5.png)
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_1*
+*Figuras 1-4: Capturas de ecrã do trabalho desenvolvido na aula durante a task_1*
 
 
 ###  Task 2: Passing Environment Variables from Parent Process to Child Process
@@ -151,7 +151,7 @@ void main() {
 **3 - Comparação:** O comando diff não mostrou diferenças entre as duas saídas, o que confirma que as variáveis de ambiente são herdadas sem alterações pelo processo filho.
 
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_2*
+*Figuras 5-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_2*
 
 
 
