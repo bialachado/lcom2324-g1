@@ -284,12 +284,14 @@ int main() {
 `./system_env`
 
 
-**Obervações: **
+**Obervações:**
 
 - Ao executar o programa, verificamos que o comando `/usr/bin/env` é invocado e imprime todas as variáveis de ambiente que estavam definidas no processo pai.
 - Isto confirma que a função `system()`, ao invocar `/bin/sh`, passa as variáveis de ambiente do processo pai para o processo filho (neste caso, o shell `/bin/sh` e, subsequentemente, o comando `/usr/bin/env`).
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_4*
+
+![print11](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print13.png)
+*Figuras 10-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_4*
 
 
 ####  Conclusão 
