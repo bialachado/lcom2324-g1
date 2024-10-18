@@ -231,7 +231,8 @@ gcc myenv.c -o myenv
 Desta vez, o novo programa `/usr/bin/env` herda corretamente as variáveis de ambiente do processo chamador, imprimindo todas as variáveis que estavam definidas antes de o `execve()` ser chamado.
 
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_3*
+![print10](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print10.png)
+*Figura 9: Capturas de ecrã do trabalho desenvolvido na aula durante a task_3*
 
 
 
