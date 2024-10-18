@@ -33,6 +33,8 @@ Na pagina de **admin**, nas configurações do wordpress, havia uma pagina de **
 
 ![imagem4](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/4.png)
 
-Dentro do post **Message to our employees** estava a solução do exercicio, **flag{byebye}**
+Dentro do post **Message to our employees** estava a solução do exercicio, **flag{byebye}**.
 
 ![imagem5](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/5.png)
+
+Como medidade de segurança provisoria deveria-se sempre manter a versão do Wordpress **atualizada**.
