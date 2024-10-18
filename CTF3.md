@@ -14,6 +14,9 @@ Utilizamos um motor de pesquisa para encontrar vulnerabilidades presentes nestes
 ## CVE-2023-2732
 
 Com o CVE identificado corretamente, falta realizar a exploit e obter a chave do segundo exercicio.
+
 Encontramos uma pagina github (*https://github.com/RandomRobbieBF/CVE-2023-2732*) que detalhou como utilizar esta exploit.
+
 Seguindo as instruções desta pagina, e usando o programa *mstore-api.py* disponiblizado, obtivemos acesso ao site com a conta de admin.
+
 Encontrámos nos posts da pagina de settings wordpress a chave para o segundo exercicio, *byebye*.
