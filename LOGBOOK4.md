@@ -232,7 +232,7 @@ Desta vez, o novo programa `/usr/bin/env` herda corretamente as variáveis de am
 
 
 ![print10](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print10.png)
-*Figura 9: Captura de ecrã do trabalho desenvolvido na aula durante a task_3*
+*Figura 8: Captura de ecrã do trabalho desenvolvido na aula durante a task_3*
 
 
 
@@ -291,7 +291,7 @@ int main() {
 
 
 ![print11](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print13.png)
-*Figura 10: Captura de ecrã do trabalho desenvolvido na aula durante a task_4*
+*Figura 9: Captura de ecrã do trabalho desenvolvido na aula durante a task_4*
 
 
 ####  Conclusão 
@@ -371,7 +371,8 @@ export MY_VAR="Test Variable"
 **Comportamento Potencialmente Perigoso:** Se um utilizador puder definir variáveis como `PATH` ou `LD_LIBRARY_PATH`, ele pode redirecionar o programa para utilizar binários ou bibliotecas de locais maliciosos, comprometendo a segurança do sistema. Isso demonstra a importância de controlar o ambiente de execução de programas Set-UID.
 
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_5*
+![print16](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print16.png)
+*Figura 10: Captura de ecrã do trabalho desenvolvido na aula durante a task_5*
 
 
 ####  Conclusão 
@@ -450,7 +451,9 @@ export PATH=/home/user/malicious:$PATH
 - Ao repetir o ataque com `/bin/zsh`, conseguimos executar o código malicioso com os privilégios de `root`, uma vez que o `zsh` não altera os IDs de utilizador automaticamente.
 
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_6*
+![print20](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print20.png)
+![print21](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print21.png)
+*Figuras 11 e 12: Capturas de ecrã do trabalho desenvolvido na aula durante a task_6*
 
 
 
@@ -538,7 +541,6 @@ sudo chmod 4755 catall
 
 - **Comportamento com `execve()`:** A função `execve()` elimina a vulnerabilidade associada ao `system()`, uma vez que o shell não é invocado e o controlo das variáveis de ambiente, como `PATH`, não influencia a execução do comando. Dessa forma, o programa mantém a segurança esperada e o utilizador malicioso não consegue explorar a execução de comandos.
 
-*Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_8*
 
 
 ####  Conclusão
