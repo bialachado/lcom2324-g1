@@ -151,7 +151,10 @@ void main() {
 **3 - Comparação:** O comando diff não mostrou diferenças entre as duas saídas, o que confirma que as variáveis de ambiente são herdadas sem alterações pelo processo filho.
 
 
-*Figuras 5-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_2*
+![print6](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print6.png)
+![print7](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print7.png)
+![print8](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/Screenshot_2024-10-18_at_11.59.21.png)
+*Figuras 5-7: Capturas de ecrã do trabalho desenvolvido na aula durante a task_2*
 
 
 
