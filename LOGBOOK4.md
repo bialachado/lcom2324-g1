@@ -51,6 +51,10 @@ Nota: A variável MY_VAR deixará de estar disponível após este comando.
 
 
 ![print1](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print1.png)
+![print3](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print3.png)
+![print4](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/Screenshot_2024-10-18_at_10.55.28.png)
+![print5](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/print5.png)
+
 *Figuras 1-: Capturas de ecrã do trabalho desenvolvido na aula durante a task_1*
 
 
