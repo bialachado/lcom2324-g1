@@ -19,12 +19,20 @@ Com o CVE identificado corretamente, falta realizar a exploit e obter a chave do
 Encontramos uma pagina github (*https://github.com/RandomRobbieBF/CVE-2023-2732*) que detalhou como utilizar esta exploit.
 
 ### Passo 1 - Aceder ao URL do site Wordpress
+Após clonar o repositório, seguimos as instruções apresentadas.
 
 ![imagem1](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/1.png)
 
+![imagem2](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/2.png)
 
+Abrimos ambos os links aqui dados e acedemos ao site com o user **admin**.
 
+![imagem3](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/3.png)
 
-Seguindo as instruções desta pagina, e usando o programa *mstore-api.py* disponiblizado, obtivemos acesso ao site com a conta de admin.
+Na pagina de **admin**, nas configurações do wordpress, havia uma pagina de **posts**.
 
-Encontrámos nos posts da pagina de settings wordpress a chave para o segundo exercicio, *byebye*.
+![imagem4](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/4.png)
+
+Dentro do post **Message to our employees** estava a solução do exercicio, **flag{byebye}**
+
+![imagem5](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF3_images/5.png)
