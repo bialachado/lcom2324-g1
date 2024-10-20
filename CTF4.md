@@ -1,0 +1,2 @@
+Contexto:
+O desafio envolve um servidor web que corre num sistema Linux, disponível no endereço http://ctf-fsi.fe.up.pt:5002. O objetivo era identificar uma vulnerabilidade específica associada a uma CVE, explorá-la e obter uma flag do sistema.
