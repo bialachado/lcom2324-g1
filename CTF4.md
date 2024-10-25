@@ -27,7 +27,10 @@ Este comando tira partido da vulnerabilidade para injetar o comando cat /var/fla
 
 Obteve-se o conteúdo da flag através da submissão do código apresentado no "browser" do site, que foi, posteriormente, submetida no formato pedido.
 
+![print1](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/Screenshot_2024-10-25_at_12.24.22.png)
+![print2](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/Screenshot_2024-10-25_at_12.24.30.png?ref_type=heads)
 
+_Figuras 1 e 2 - Execução do CTF_
 
 ## Contramedidas
 
@@ -42,6 +45,7 @@ Para evitar o sucesso deste tipo de ataque, existem várias contramedidas que po
 **Desativação de CGI:** Como o ataque aproveita scripts CGI que executam o Bash, a desativação ou substituição de CGI por soluções mais seguras poderia ter reduzido a superfície de ataque.
 
 **Monitorização de Segurança:** Ferramentas de monitorização de segurança, como IDS (Intrusion Detection Systems), poderiam ter sido configuradas para detetar tentativas de exploração de variáveis de ambiente anómalas. Isso teria permitido uma resposta rápida a tentativas de ataque.
+
 
 
 ## Referências 
