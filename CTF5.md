@@ -1,18 +1,21 @@
 #CTF5 
 
 **1. Configuração do ambiente**
+
 1.1.: Ferramentas necessárias:
 - checksec
 - gcc-multilib
 - pwntools
 
 **2. Análise Inicial**
+
 2.1.: O comando checksec foi utilizado para verificar as proteções do binário:
 
 `checksec program`
 
 
 **3. Análise do Código Fonte**
+
 3.1.: No ficheiro main.c, foi identificado que o programa abria e lia ficheiros, como o rules.txt.
 
 3.2.: Descobriu-se que era possível manipular a entrada do programa para alterar o nome do ficheiro a ser lido.
@@ -24,11 +27,13 @@ Foi determinado que seria possível explorar a vulnerabilidade para substituir o
 
 
 **4. Exploração da Vulnerabilidade**
+
 4.1.: Testes Locais:
 - Iniciou-se a exploração localmente utilizando o script exploit-template.py.
 - Modificou-se o script para enviar uma entrada longa o suficiente para causar o overflow e redirecionar o programa para abrir o ficheiro flag.txt.
 
 4.2.:Exploit Desenvolvido:
+
 O exploit final consistia no envio de um payload que sobrescrevia o buffer e alterava o comportamento do programa. 
 
 
