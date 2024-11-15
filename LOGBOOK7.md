@@ -94,7 +94,7 @@ Questão 1: Qual o propósito das Linhas ➀ e ➁?
 
 Questão 2: E se apenas o modo Editor estivesse disponível no campo "About Me"?
 - Se o modo Editor fosse o único disponível, o ataque poderia falhar devido à inclusão de código HTML adicional ao redor do script.
-- Solução alternativa: Ofuscar o código JavaScript dentro de tags <img> ou outro elemento que seja processado pelo navegador, contornando a restrição. Por exemplo:
+- Solução alternativa: Ofuscar o código JavaScript dentro de tags `<img>` ou outro elemento que seja processado pelo navegador, contornando a restrição. Por exemplo:
 `<img src="x" onerror="window.onload=function(){ /* código malicioso */ }">`
 
 
