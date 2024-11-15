@@ -8,13 +8,17 @@
 
 **2. Análise Inicial**
 2.1.: O comando checksec foi utilizado para verificar as proteções do binário:
+
 `checksec program`
 
 
 **3. Análise do Código Fonte**
 3.1.: No ficheiro main.c, foi identificado que o programa abria e lia ficheiros, como o rules.txt.
+
 3.2.: Descobriu-se que era possível manipular a entrada do programa para alterar o nome do ficheiro a ser lido.
+
 3.3.: Identificou-se uma vulnerabilidade de buffer overflow numa função que copiava a entrada do utilizador para um buffer fixo, sem verificar o tamanho da entrada.
+
 3.4.: Conclusão:
 Foi determinado que seria possível explorar a vulnerabilidade para substituir o ficheiro lido por flag.txt.
 
