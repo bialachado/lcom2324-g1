@@ -13,6 +13,7 @@
 
 `checksec program`
 
+![1](assets/CTF5_images/CTF5_1.jpeg)
 
 **3. Análise do Código Fonte**
 
@@ -31,6 +32,8 @@ Foi determinado que seria possível explorar a vulnerabilidade para substituir o
 4.1.: Testes Locais:
 - Iniciou-se a exploração localmente utilizando o script exploit-template.py.
 - Modificou-se o script para enviar uma entrada longa o suficiente para causar o overflow e redirecionar o programa para abrir o ficheiro flag.txt.
+
+![2](assets/CTF5_images/CTF5_2.jpeg)
 
 4.2.:Exploit Desenvolvido:
 
