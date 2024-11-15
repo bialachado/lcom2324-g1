@@ -35,6 +35,8 @@ Foi determinado que seria possível explorar a vulnerabilidade para substituir o
 
 ![2](assets/CTF5_images/CTF5_2.jpeg)
 
+E encontrámos a `flag{4dm1n_fun_w45_0wn3d}`
+
 4.2.:Exploit Desenvolvido:
 
 O exploit final consistia no envio de um payload que sobrescrevia o buffer e alterava o comportamento do programa. 
