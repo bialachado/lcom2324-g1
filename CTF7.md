@@ -16,6 +16,8 @@ A página do desafio encontra-se alojada no endereço `http://ctf-fsi.fe.up.pt:5
 - **Burp Suite**: Para análise mais detalhada e manipulação de requisições.
 - **Google Chrome**: O enunciado alertava que o exploit não funcionava corretamente no Firefox.
 
+![Página](assets/CTF7_images/CTF7_1.png)
+
 Ao analisar a página, foram observadas as seguintes características:
 - Estrutura HTML básica.
 - Vários parâmetros na URL que pareciam ser manipuláveis (`/?h`, `/?k304=n`).
@@ -57,7 +59,7 @@ Ao abrir este link no navegador:
 1. O código foi injetado e executado.
 2. A flag protegida foi exibida num alerta.
 
-
+![Pop-up](assets/CTF7_images/CTF7_2.png)
 
 Flag encontrada:
 ```
