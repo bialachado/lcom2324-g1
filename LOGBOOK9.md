@@ -143,11 +143,25 @@ pyeongchang
 
 
 ## Tarefa 2:  _Encryption using Different Ciphers and Modes_
-### Cifragem:
 
+Nesta tarefa, exploramos a encriptação e a desencriptação de texto utilizando o algoritmo AES-128 em diferentes modos de operação: ECB, CBC e CTR. Cada modo possui características distintas que influenciam a segurança e o comportamento da encriptação, especialmente na forma como lidam com padrões repetitivos no texto.
+
+O objetivo desta tarefa é compreender como cada modo afeta a integridade e a confidencialidade dos dados, analisando também as diferenças entre os processos de encriptação e desencriptação.
+
+
+### Cifragem
+
+**Criação do Arquivo de Texto:**
+
+Foi criado um arquivo `plaintext.txt` com mais de 1000 bytes:
+```bash
+$ python3 -c "print('1234567890' * 100)" > plaintext.txt
+```
+
+A figura seguinte apresenta a execução de comandos para encriptar o ficheiro plaintext.txt utilizando o algoritmo AES-128 nos diferentes modos de operação. Foram especificados os parâmetros da chave de encriptação `(-K)` e o vetor de inicialização `(-iv)`, quando necessário. No entanto, são exibidos alguns erros, como a ausência de um IV no modo CBC e mensagens que indicam que o tamanho da chave hexadecimal foi automaticamente ajustado com bytes de preenchimento.
 
 ![5](assets/LOGBOOK9/i9.jpeg)
-
+_Figura 5 : Tentativa de encriptação do ficheiro plaintext.txt utilizando os modos AES-128-ECB, AES-128-CBC e AES-128-CTR_
 
 **Flags especificadas:**
 
@@ -163,7 +177,7 @@ pyeongchang
 - `AES-128-CTR`: Transforma o texto em fluxo contínuo, cifrando blocos de forma independente, mas com base num contador incrementado.
 
 
-### Decifragem:
+### Decifragem
 **Flags especificadas:**
 
 - As mesmas que na cifragem, exceto por substituir `-e` por `-d` para indicar decifragem.
@@ -174,12 +188,114 @@ pyeongchang
     - `AES-128-ECB` decifra cada bloco de forma independente, mas é vulnerável a padrões repetidos.
 
 
-
-
 ## Tarefa 5: _Error Propagation – Corrupted Cipher Text_
 
 **Objetivo:** Estudar o impacto de um erro na propagação de informações em diferentes modos de cifra AES-128 ao decifrar um ficheiro cifrado com um byte corrompido.
 
-### Conclusões: 
+### Criptografia
+O ficheiro `plaintext.txt` anteriormente criado, foi criptografado nos modos **ECB**, **CBC**, **CFB** e **OFB**, usando a chave e o vetor de inicialização (IV) definidos. 
+Para o modo ECB, que não usa IV, o comando é mais simples.
+
+```bash
+# Modo ECB
+$ openssl enc -aes-128-ecb -e -in plaintext.txt -out ecb_output.bin   -K 00112233445566778889aabbccddeeff
+
+# Modo CBC
+$ openssl enc -aes-128-cbc -e -in plaintext.txt -out cbc_output.bin   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+
+# Modo CFB
+$ openssl enc -aes-128-cfb -e -in plaintext.txt -out cfb_output.bin   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+
+# Modo OFB
+$ openssl enc -aes-128-ofb -e -in plaintext.txt -out ofb_output.bin   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+```
+
+![6](assets/LOGBOOK9/i10.png)
+_Figura 6 : plaintext.txt criptografado no modo ECB_
+
+### Corrupção do Byte
+O **150º byte** calculado como `50 * G`, com \(sendo `G` o número do nosso grupo: `3`\) foi alterado para `0x00` usando o editor hexadecimal `bless`:
+
+1. Abrimos o arquivo criptografado no editor hexadecimal:
+   ```bash
+   $ bless cbc_output.bin
+   ```
+
+![7](assets/LOGBOOK9/i11.png)
+_Figura 7 : plaintext.txt criptografado no modo ECB no editor Bless_
+
+2. Localizámos o **150º byte** (índice 149 no editor) e alterámos o valor para `0x00`:
+
+![8](assets/LOGBOOK9/i12.png)
+_Figura 8 : Alteração do 150º byte_
+
+![9](assets/LOGBOOK9/i13.png)
+_Figura 9 : Verificação da alteração no terminal_
+
+### Decifragem
+Os arquivos corrompidos foram decifrados para verificar a propagação do erro:
+
+```bash
+# Decifragem em modo ECB
+$ openssl enc -aes-128-ecb -d -in ecb_output_corrupted.bin -out decrypted_ecb.txt   -K 00112233445566778889aabbccddeeff
+
+# Decifragem em modo CBC
+$ openssl enc -aes-128-cbc -d -in cbc_output_corrupted.bin -out decrypted_cbc.txt   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+
+# Decifragem em modo CFB
+$ openssl enc -aes-128-cfb -d -in cfb_output_corrupted.bin -out decrypted_cfb.txt   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+
+# Decifragem em modo OFB
+$ openssl enc -aes-128-ofb -d -in ofb_output_corrupted.bin -out decrypted_ofb.txt   -K 00112233445566778889aabbccddeeff   -iv 01020304050607080000000000000000
+```
+
+### Análise das Diferenças
+As diferenças entre o arquivo original e os arquivos decifrados foram avaliadas utilizando o seguinte script Python:
+
+```python
+# diff.py
+with open('plaintext.txt', 'rb') as f1, open('decrypted.txt', 'rb') as f2:
+    original = f1.read()
+    decrypted = f2.read()
+
+diff_bytes = sum(1 for i in range(min(len(original), len(decrypted))) 
+                 if original[i] != decrypted[i])
+print("Bytes diferentes:", diff_bytes + abs(len(original) - len(decrypted)))
+```
+
+### Resultados Obtidos
+
+| **Modo** | **Bytes Corrompidos** | **Observação**                              |
+|----------|-----------------------|--------------------------------------------|
+| **ECB**  | 16                    | Apenas o bloco de 16 bytes afetado.         |
+| **CBC**  | 17                    | Propagação do erro ao próximo bloco.        |
+| **CFB**  | 17                    | Semelhante ao CBC.                          |
+| **OFB**  | 1                     | Apenas o byte corrompido é afetado.         |
+
+### Análise
+
+- **ECB**: Como o erro ocorre em um bloco isolado, a corrupção afeta apenas os 16 bytes do bloco em que o byte alterado está localizado.
+- **CBC**: O erro propaga para o bloco seguinte devido à dependência do IV gerado dinamicamente.
+- **CFB**: Similar ao CBC, o erro afeta um bloco adicional.
+- **OFB**: Devido à independência de blocos no modo OFB, apenas o byte modificado é alterado na saída.
+
+## Conclusões 
+
+**Impacto de um Byte Corrompido nos Modos de Cifra:**
+- *AES-128-ECB (Electronic Codebook):*
+    - Um erro num bloco afeta apenas o bloco correspondente, pois cada bloco é cifrado/decifrado de forma independente.
+    - Recuperação: Apenas o bloco corrompido é ilegível; o resto do ficheiro pode ser recuperado.
+
+- *AES-128-CBC (Cipher Block Chaining):*
+    - O erro num bloco afeta não só o bloco atual, mas também o próximo, pois o bloco seguinte depende do anterior.
+    - Recuperação: Dois blocos consecutivos são afetados; o restante é recuperável.
+
+- *AES-128-CFB (Cipher Feedback)*:
+    - Funciona como uma cifra de fluxo; um erro afeta apenas os bytes subsequentes até o próximo sincronismo.
+    - Recuperação: Uma pequena porção subsequente ao erro será ilegível, mas o restante será recuperável.
+
+- *AES-128-OFB (Output Feedback)*:
+    - Semelhante ao CFB, mas o erro não se propaga, pois o fluxo de bits gerado é independente do texto cifrado.
+    - Recuperação: Apenas o byte corrompido é ilegível; o resto é recuperado corretamente.
 
 
