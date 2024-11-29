@@ -147,12 +147,28 @@ pyeongchang
 
 **Flags especificadas:**
 
+- `aes-128-ecb`, `aes-128-cbc`, ou `aes-128-ctr`: para escolher o modo de cifra.
+- `e`: para especificar a cifragem.
+- `K`: para definir a chave de encriptação (em hexadecimal).
+- `iv`: apenas para os modos `CBC` e `CTR`, para fornecer o vetor de inicialização (em hexadecimal).
 
 **Diferença entre os modos:**
 
+- `AES-128-ECB`: Encripta cada bloco de texto de forma independente. Repetições no texto produzem padrões no texto cifrado.
+- `AES-128-CBC`: Cada bloco é cifrado com base no bloco anterior e no IV, eliminando padrões repetidos.
+- `AES-128-CTR`: Transforma o texto em fluxo contínuo, cifrando blocos de forma independente, mas com base num contador incrementado.
 
 
 ### Decifragem:
+**Flags especificadas:**
+
+- As mesmas que na cifragem, exceto por substituir `-e` por `-d` para indicar decifragem.
+
+- Diferença principal entre AES-128-CTR e os restantes modos:
+    - `AES-128-CTR` opera como uma cifra de fluxo, utilizando um contador para gerar os blocos cifrados, permitindo decifração bloco a bloco sem dependência dos anteriores.
+    - `AES-128-CBC` requer o bloco anterior para decifrar o atual, tornando a operação sequencial.
+    - `AES-128-ECB` decifra cada bloco de forma independente, mas é vulnerável a padrões repetidos.
+
 
 
 
