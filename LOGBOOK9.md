@@ -96,11 +96,13 @@ vhp: 10
 ![1](assets/LOGBOOK9/i6.jpeg)
 ![2](assets/LOGBOOK9/i2.jpeg)
 ![3](assets/LOGBOOK9/i1.jpeg)
+
 _Figuras 1-3 : processo de obtenção do texto decifrado_
 
 
 - aplicação das mudanças feitas ao ficheiro:
 ![1](assets/LOGBOOK9/i8.jpeg)
+
 _Figura 4: obtenção do texto decifrado_
 
 
