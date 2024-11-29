@@ -81,8 +81,6 @@ vhp: 10
 ```
 
 
-
-
 ### Passo 2:
 - **analisar o output do programa**;
 - **consulta das páginas recomendadas no guião**:
@@ -102,9 +100,8 @@ _Figuras 1-3 : processo de obtenção do texto decifrado_
 
 
 - aplicação das mudanças feitas ao ficheiro:
-
-
-_Figuras 4-y : obtenção do texto decifrado_
+![1](assets/LOGBOOK9/i8.jpeg)
+_Figura 4: obtenção do texto decifrado_
 
 
 ### Resultado final:
@@ -128,17 +125,17 @@ ednxuratvur
 
 Excerto do Resultado Obtido :  `out.txt`
 ```
-THE OSCARS TURN  ON SUNDAY WHICH SEEMS ABOUT RIGHT AFTER THIS LONG STRANGE
-AWARDS TRIP THE BAGGER FEELS LIKE A NONAGENARIAN TOO
+the oscars turn on sunday which seems about right after this long strange
+awards trip the bagger feels like a nonagenarian too
 
-THE AWARDS RACE WAS BOOKENDED BY THE DEMISE OF HARVEY WEINSTEIN AT ITS OUTSET
-AND THE APPARENT IMPLOSION OF HIS FILM COMPANY AT THE END AND IT WAS SHAPED BY
-THE EMERGENCE OF METOO TIMES UP BLACKGOWN POLITICS ARMCANDY ACTIVISM AND
-A NATIONAL CONVERSATION AS BRIEF AND MAD AS A FEVER DREAM ABOUT WHETHER THERE
-OUGHT TO BE A PRESIDENT WINFREY THE SEASON DIDNT JUST SEEM EXTRA LONG IT WAS
-EXTRA LONG BECAUSE THE OSCARS WERE MOVED TO THE FIRST WEEKEND IN MARCH TO
-AVOID CONFLICTING WITH THE CLOSING CEREMONY OF THE WINTER OLYMPICS THANKS
-PYEONGCHANG
+the awards race was bookended by the demise of harvey weinstein at its outset
+and the apparent implosion of his film company at the end and it was shaped by
+the emergence of metoo times up blackgown politics armcandy activism and
+a national conversation as brief and mad as a fever dream about whether there
+ought to be a president winfrey the season didnt just seem extra long it was
+extra long because the oscars were moved to the first weekend in march to
+avoid conflicting with the closing ceremony of the winter olympics thanks
+pyeongchang
 ```
 
 
