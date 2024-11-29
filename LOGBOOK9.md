@@ -101,7 +101,7 @@ _Figuras 1-3 : processo de obtenção do texto decifrado_
 
 
 - aplicação das mudanças feitas ao ficheiro:
-![1](assets/LOGBOOK9/i8.jpeg)
+![4](assets/LOGBOOK9/i8.jpeg)
 
 _Figura 4: obtenção do texto decifrado_
 
@@ -144,6 +144,10 @@ pyeongchang
 
 ## Tarefa 2:  _Encryption using Different Ciphers and Modes_
 ### Cifragem:
+
+
+![5](assets/LOGBOOK9/i9.jpeg)
+
 
 **Flags especificadas:**
 
