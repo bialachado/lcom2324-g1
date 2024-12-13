@@ -77,6 +77,24 @@ Tratei de substituir segundo as letras mais comuns na lingua portuguesa, e a o r
 
 Tratei de substituir primeiro o ~ por 'e',  o ( por 'a', o ] por 'o', etc., consultando também várias listas das palavras mais comuns na lingua portuguesa, particularmente conjunções e preposições com tamanho <=3, 'de', 'mas', 'e', 'ou', 'se', 'com' etc., comparando outra vez com as frequências encontradas com o algoritmo python.
 
+Lista de palavras:
+![Lista_de_palavras](https://git.fe.up.pt/fsi/fsi2425/logs/l03g03/-/raw/main/assets/CTF10_images/palavrascomuns.png)
+
+Para fazer substituições mais fáceis escrevi um script python simples:
+
+```
+cypher = "~!]*(%*~!(!~?($-~!~!],~;~@(/,~$~+(?];(=~+~#>,%~/.]_%$~-;~/]~/!]*(>.!~])*]$>]-;>~*(%;(<]/>|;(==>_%]/=~$>-+(*]$].,]=(*,~!(*($/]~/*~$~(;]-,$(!~!]<].~~<~.,~-!((!~~.~].^%]$!~.]=$(,>-~!(/%_~$/]~/,]=.]/>=>,~!(~;%=*$>$(./~-;~!($].<]$-~-!(~/@].#]-<>;~],]$].~=~;+~!(.*($,>-_<($~=!(,$(<]%>.(.,~$~,/],~!(~-(*$(=(@>!(*]/~$]@>.,~~,/],>.=(]&~-!]$*($,%_~/;(=((#?];,>@(!]*$]=>~$(.~,/],~.^%]~(/(-_(!]=~>..],]-+~=!>.,>-_%>!(*]/~$]_%/~$>!~!]*~$~].,],$(<]%!>.*%,~!(~(/(-_(!~]*(;~!]<($~=;(-.>!]$~!(.,(!~.~.=~$;~.(#,>!~.*]/{-,+$$](.;~./*%,+}"
+map = {
+    '~': 'e',
+    '(': 'a',
+    ']': 'o',
+    '!': 'r',
+    '$': 's'
+}
+res = ''.join(map.get(c, c) for c in cypher)
+print(res)
+```
+
 O resultado final dessas três letras, 'e' 'a' e 'o' foi '[', '~' e '(', os três simbolos inicialmente substituidos, mas por letras diferentes.
 
 Pouco a pouco, por tentativa e erro, palavras e bocados de texto legivel foram encontrados, até que as letras substituidas foram suficientes para formar palavras grandes inteiras.
@@ -85,7 +103,7 @@ Essas palavras foram então analisadas para encontrar o assunto/genero do artigo
 
 ## 2. Identificação do tipo de artigo de noticias cifrado
 
-Depois de conseguir identificar certas palavras como taça, atleta, defesa e troféu, entendi que o artigo era sobre futebol, o que ajudou a decifrar as restantes palavras menos obvias por substituição, como Sporting e Benfica, Yander - uma revista que não conhecia e reques pesquisar por falta de outro Y (podia ser K ou Z, sendo que estas também não aparecem no resto da cifra), e os nomes dos jogadores.
+Depois de conseguir identificar certas palavras como taça, atleta, defesa e troféu, entendi que o artigo era sobre futebol, o que ajudou a decifrar as restantes palavras menos obvias por substituição, como Sporting e Benfica e os nomes dos jogadores.
 
 Cheguei a pesquisar excertos da cifra, a tentar encontrar o artigo de onde foram retirados, mas sem sucesso.
 
