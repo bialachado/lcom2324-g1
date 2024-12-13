@@ -77,6 +77,8 @@ Tratei de substituir segundo as letras mais comuns na lingua portuguesa, e a o r
 
 Tratei de substituir primeiro o ~ por 'e',  o ( por 'a', o ] por 'o', etc., consultando também várias listas das palavras mais comuns na lingua portuguesa, particularmente conjunções e preposições com tamanho <=3, 'de', 'mas', 'e', 'ou', 'se', 'com' etc., comparando outra vez com as frequências encontradas com o algoritmo python.
 
+O resultado final dessas três letras, 'e' 'a' e 'o' foi '[', '~' e '(', os três simbolos inicialmente substituidos, mas por letras diferentes.
+
 Pouco a pouco, por tentativa e erro, palavras e bocados de texto legivel foram encontrados, até que as letras substituidas foram suficientes para formar palavras grandes inteiras.
 
 Essas palavras foram então analisadas para encontrar o assunto/genero do artigo, pois isso seria também uma dica do tipo de palavras que faltam.
