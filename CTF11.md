@@ -3,7 +3,7 @@
 ## 1. Análise do cypherspec.py
 
 Foi disponiblizado pelos docentes um ficheiro cypherspec.py, usado na criação da cifra e do nonce. Ao analisar o ficheiro encontrei uma fraqueza na encriptação, a utilização de um Offset que fazia o nº de cifras possiveis passar de 2^128 a 2^8*offset.
-Esse offset tratava-se de uma random string de 3 bytes, fazendo o número de respostas 2^12, posto após a chave:
+Esse offset tratava-se de uma random string de 3 bytes, fazendo o número de respostas 2^24, posto após a chave:
 
 ```python
 #key before = bytearray(b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
