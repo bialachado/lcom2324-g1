@@ -27,6 +27,7 @@ pkt = sniff(iface='br-37296346f4ee', filter='icmp', prn=print_pkt)
 Após tornar o script executável com `chmod a+x task1A.py`, executámos o programa como _root_. No terminal do **_hostB_**, identificámos o IP correspondente usando `ifconfig`.
 
 ![1](assets/LOGBOOK13/1.png)
+
 *Terminal **Host B** container*
 
 No terminal do **_hostA_**, enviámos pacotes ICMP com `ping 10.9.0.6`.
@@ -206,6 +207,7 @@ pkt = sniff(iface='br-37296346f4ee', filter='icmp and host 1.2.3.4', prn=spoof_p
 ```
 
 ![9](assets/LOGBOOK13/10.png)
+
 *Terminal **Attacker** container*
 
 Executámos o script e enviámos pacotes ICMP para o host `1.2.3.4` a partir de **_hostA_**. 
