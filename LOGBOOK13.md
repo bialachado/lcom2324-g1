@@ -2,14 +2,26 @@
 
 # SEED Labs - Packet Sniffing and Spoofing Lab
 
+### Introdução
 
+O objetivo deste laboratório foi compreender as seguintes ameaças à comunicação em redes:
+
+**Sniffing**
+
+Sniffing de pacotes é a prática de detectar e analisar dados transmitidos em uma rede. A ferramenta mais popular para esta finalidade é o Wireshark.
+
+**Spoofing**
+
+Spoofing de pacotes é a criação de pacotes de Protocolo de Internet (IP) com um endereço de origem modificado, seja para ocultar a identidade do remetente ou para se fazer passar por outro sistema computacional. Embora não diretamente relacionado, o spoofing é frequentemente utilizado em ataques de Homem-no-Meio (_Man-in-the-Middle_).
+
+---
 ### Configuração Inicial
 
 Para configurar o ambiente, iniciámos o Docker utilizando o comando `dcbuild` e, em seguida, inicializámos os _containers_ com o comando `dcup`. Identificámos os IDs dos _containers_ com `dockps` e, em terminais distintos, acedemos às _shells_ dos _containers_ correspondentes ao **_attacker_**, **hostA** e **hostB**, através do comando `docksh`.
 
 ---
 
-### Task 1.1 - Captura de Pacotes
+### Task 1.1 - Sniffing Packets
 
 No terminal do **_attacker_**, utilizámos o comando `ifconfig` para identificar o nome da interface de rede. Criámos o script `task1A.py` no diretório `/volumes` e configurámos a interface no código fornecido:
 
