@@ -218,16 +218,47 @@ def spoof_pkt(pkt):
 pkt = sniff(iface='br-37296346f4ee', filter='icmp and host 1.2.3.4', prn=spoof_pkt)
 ```
 
-![9](assets/LOGBOOK13/10.png)
+Executámos o programa no terminal do container do Attacker e de seguida fizemos `ping 1.2.3.4` no terminal do container do Host A:
 
+![9](assets/LOGBOOK13/10.png)
 *Terminal **Attacker** container*
 
-Executámos o script e enviámos pacotes ICMP para o host `1.2.3.4` a partir de **_hostA_**. 
 
 ![10](assets/LOGBOOK13/9.png)
 *Terminal **Host A** container*
 
-Observámos que o **_attacker_** gerou respostas falsificadas para os pacotes ICMP recebidos. Repetimos o processo para diferentes hosts e sub-redes, validando os resultados em cada cenário.
+
+Para enviar pacotes ICMP para um host inexistente na LAN, modificámos o filtro na última linha do ficheiro `task1D.py`:
+
+```python
+pkt = sniff(iface='br-37296346f4ee', filter='icmp and host 10.9.0.99', prn=spoof_pkt)
+```
+
+Executámos novamente o programa e, desta vez, no **_hostA_**, utilizámos o comando `ping 10.9.0.99`. 
+
+No **_attacker_**, não houve qualquer saída no terminal. Já no **_hostA_**, recebemos as seguintes mensagens:
+
+![12](assets/LOGBOOK13/12.png)
+*Terminal **Host A** container*
+
+
+Como o endereço IP `10.9.0.99` não existe na LAN, ele não possui um endereço MAC associado, o que impede o mapeamento do IP para o MAC na tabela ARP.
+
+Em seguida, enviámos pacotes ICMP para um host existente na Internet. Alterámos o filtro no script para:
+
+```python
+pkt = sniff(iface='br-37296346f4ee', filter='icmp and host 8.8.8.8', prn=spoof_pkt)
+```
+
+Executámos novamente o programa e, no **_hostA_**, utilizámos o comando `ping 8.8.8.8`.
+
+![13](assets/LOGBOOK13/13.png)
+*Terminal **Attacker** container*
+
+No terminal do **_hostA_**, observámos que tanto pacotes do host real quanto pacotes falsificados foram recebidos, alguns marcados como _DUP_ (duplicados).
+
+![14](assets/LOGBOOK13/14.png)
+*Terminal **Host A** container*
 
 ---
 
