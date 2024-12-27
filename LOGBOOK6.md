@@ -15,8 +15,6 @@ sudo sysctl -w kernel.randomize_va_space=0
 
 Compilámos o programa utilizando `make` e copiámos o binário para a pasta destinada aos contentores Docker com `make install`.
 
-![setup](assets/LOGBOOK_6_images/setup.png)
-
 Posteriormente, executámos `docker-compose build` e `docker-compose up`. Abrimos um segundo terminal para interagir com os servidores recém-configurados, cada um executando uma instância do programa vulnerável. As mensagens do programa foram exibidas no primeiro terminal.
 
 ---
